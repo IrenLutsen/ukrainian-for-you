@@ -64,7 +64,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Скільки триває одне заняття?", "acceptedAnswer": { "@type": "Answer", "text": "30 хвилин для молодших дітей або 45 хвилин для старших, індивідуально з вчителем, у форматі відеодзвінка." } },
-        { "@type": "Question", "name": "Що робити, якщо дитина зовсім не говорить, тільки розуміє?", "acceptedAnswer": { "@type": "Answer", "text": "Це найпоширеніша ситуація. Після заявки ми уточнюємо рівень у WhatsApp і вчитель підбирає темп під конкретну дитину." } },
+        { "@type": "Question", "name": "Що робити, якщо дитина зовсім не говорить, тільки розуміє?", "acceptedAnswer": { "@type": "Answer", "text": "Це найпоширеніша ситуація. Після вашого повідомлення ми уточнюємо рівень у WhatsApp і вчитель підбирає темп під конкретну дитину." } },
         { "@type": "Question", "name": "З якого віку можна починати?", "acceptedAnswer": { "@type": "Answer", "text": "Від 5 років." } },
         { "@type": "Question", "name": "Заняття індивідуальні чи групові?", "acceptedAnswer": { "@type": "Answer", "text": "Зараз це індивідуальні заняття 1-на-1 з вчителем." } },
         { "@type": "Question", "name": "Чи можна спробувати перед оплатою?", "acceptedAnswer": { "@type": "Answer", "text": "Так, перед записом на пакет ми пропонуємо безкоштовну ознайомчу зустріч." } },
@@ -213,24 +213,6 @@ details.faq-item summary::after{content:"+";font-size:1.6rem;font-weight:400;col
 details.faq-item[open] summary::after{content:"–"}
 details.faq-item p{margin-top:12px;color:var(--muted)}
 
-/* booking form */
-.book-card{border:1.5px solid var(--ink);border-radius:10px;padding:30px 26px;margin-top:10px}
-.book-card .pill{background:var(--lime);color:var(--ink);box-shadow:0 8px 22px rgba(207,246,113,.55);width:100%;transition:background-color .15s ease,box-shadow .15s ease,transform .15s ease}
-.book-card .pill:hover{background:var(--lime-dark);box-shadow:0 10px 26px rgba(207,246,113,.75)}
-.book-card .pill:active{background:var(--lime-dark);transform:translateY(1px)}
-.book-field{margin-bottom:16px}
-.book-field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:6px}
-.book-field input,.book-field select,.book-field textarea{
-  width:100%;padding:13px 14px;border-radius:8px;border:1.5px solid var(--line);
-  font-family:var(--font);font-size:1rem;background:#fff;
-}
-.book-field input:focus,.book-field select:focus,.book-field textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
-.book-consent{display:flex;gap:10px;align-items:flex-start;font-size:.82rem;color:var(--muted);margin-bottom:18px}
-.book-consent input{margin-top:3px}
-.book-success{display:none;text-align:center}
-.book-success.show{display:block}
-.book-form.hide{display:none}
-
 /* legal */
 details.legal-block{margin-bottom:14px;border:1.5px solid var(--line);border-radius:14px;padding:16px 20px}
 details.legal-block summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -247,28 +229,23 @@ footer .foot-links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;m
 footer .foot-links a{text-decoration:none;color:var(--muted)}
 footer .copy{font-size:.82rem;color:var(--muted)}
 
-/* ---------- Lead magnet popup ---------- */
-.lm-overlay{position:fixed;inset:0;background:rgba(17,17,17,.6);display:none;align-items:center;justify-content:center;z-index:999;padding:20px}
-.lm-overlay.open{display:flex}
-.lm-modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:36px 32px 32px;position:relative;text-align:center;box-shadow:0 20px 60px rgba(17,17,17,.25);max-height:92vh;overflow-y:auto}
-.lm-close{position:absolute;top:14px;right:14px;width:32px;height:32px;border:none;background:transparent;cursor:pointer;color:var(--muted);font-size:20px;line-height:1;border-radius:50%}
-.lm-close:hover{background:var(--soft)}
-.lm-modal .lm-icon{margin:0 auto 14px;width:56px;height:50px}
-.lm-modal h3{font-size:1.5rem;margin-bottom:10px;font-weight:600}
-.lm-modal .lm-sub{color:var(--muted);font-size:.95rem;margin-bottom:18px}
-.lm-preview{display:flex;gap:8px;justify-content:center;margin-bottom:20px;flex-wrap:wrap}
-.lm-preview span{width:42px;height:42px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;color:var(--blue);border:1.5px solid var(--line)}
-.lm-form{display:flex;flex-direction:column;gap:10px}
-.lm-form input[type=email],.lm-form input[type=text]{padding:13px 14px;border-radius:8px;border:1.5px solid var(--line);font-family:var(--font);font-size:15px;width:100%}
-.lm-form input:focus{outline:2px solid var(--blue);outline-offset:1px}
-.lm-submit{background:var(--lime);color:var(--ink);border:none;border-radius:999px;padding:14px 16px;font-weight:600;font-size:15px;cursor:pointer;font-family:var(--font);box-shadow:0 8px 22px rgba(207,246,113,.55)}
-.lm-submit:hover{background:var(--lime-dark)}
-.lm-fine{font-size:12px;color:var(--muted);margin-top:10px}
-.lm-success{display:none}
-.lm-success.show{display:block}
-.lm-success .lm-download{display:inline-block;margin-top:6px;background:var(--lime);color:var(--ink);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none}
-.lm-success .lm-download:hover{background:var(--lime-dark)}
-.lm-step-form.hide{display:none}
+/* teachers */
+section.soft{background:var(--soft)}
+.teachers-wrap{margin-top:28px}
+.teachers{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.teachers::-webkit-scrollbar{display:none}
+.teacher{flex:0 0 min(62vw,240px);scroll-snap-align:center;display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.teacher__media{position:relative;display:block;padding:0;border:0;background:#111;border-radius:18px;overflow:hidden;cursor:pointer;aspect-ratio:9/16;box-shadow:0 10px 28px rgba(17,17,17,.18)}
+.teacher__media img{width:100%;height:100%;object-fit:cover;display:block}
+.teacher__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--lime);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:1.3rem;padding-left:4px;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s}
+.teacher__media:hover .teacher__play{transform:translate(-50%,-50%) scale(1.08)}
+.teacher .pill{padding:13px 16px;font-size:.98rem;text-align:center;min-height:58px;line-height:1.2}
+.teachers-hint{margin-top:4px}
+@media (min-width:900px){.teachers{justify-content:center;flex-wrap:wrap;overflow:visible}.teachers-hint{display:none}.teacher{flex-basis:200px}}
+.vmodal{position:fixed;inset:0;background:rgba(17,17,17,.88);z-index:999;display:flex;align-items:center;justify-content:center;padding:16px}
+.vmodal[hidden]{display:none}
+.vmodal video{max-height:88vh;max-width:min(100%,495px);aspect-ratio:9/16;border-radius:14px;background:#000}
+.vmodal__close{position:absolute;top:10px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:1.7rem;line-height:1;cursor:pointer}
 </style>
 </head>
 <body>
@@ -291,7 +268,7 @@ footer .copy{font-size:.82rem;color:var(--muted)}
     </div>
   </div>
   <div class="col pill-wrap" style="margin-top:0;">
-    <a class="pill" href="#book">
+    <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20a%20Ukrainian%20teacher%20for%20my%20child." target="_blank" rel="noopener">
       <span class="ua">👋 Безкоштовне заняття</span><span class="en">👋 Free lesson</span>
     </a>
   </div>
@@ -312,7 +289,7 @@ footer .copy{font-size:.82rem;color:var(--muted)}
         <span class="en">One-on-one online Ukrainian lessons for children aged 5 and up. We help your child speak, read and write Ukrainian more confidently, so they can talk freely with family and stay connected to their roots.</span>
       </p>
       <div class="pill-row">
-        <a class="pill" href="#book"><span class="ua">👋 Безкоштовне заняття →</span><span class="en">👋 Free lesson →</span></a>
+        <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20a%20Ukrainian%20teacher%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">👋 Безкоштовне заняття →</span><span class="en">👋 Free lesson →</span></a>
         <a class="pill pill--blue" href="https://wa.me/380683521151?text=%D0%9F%D1%80%D0%B8%D0%B2%D1%96%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B4%D1%96%D0%B7%D0%BD%D0%B0%D1%82%D0%B8%D1%81%D1%8F%20%D0%BF%D1%80%D0%BE%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D1%82%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D0%B8%20%F0%9F%99%82" target="_blank" rel="noopener">💬 WhatsApp</a>
       </div>
       <figure class="hero__img">
@@ -356,13 +333,13 @@ footer .copy{font-size:.82rem;color:var(--muted)}
 
       <div class="step" tabindex="0" role="button">
         <p class="tag">01</p>
-        <h3><span class="ua">Залишаєте заявку</span><span class="en">You sign up</span></h3>
-        <p><span class="ua">Розповідаєте про вік дитини, країну проживання та її рівень української.</span><span class="en">Tell us your child's age, country of residence and Ukrainian level.</span></p>
+        <h3><span class="ua">Пишете нам у WhatsApp</span><span class="en">You message us on WhatsApp</span></h3>
+        <p><span class="ua">Натискаєте кнопку — і в чаті вже готове повідомлення. Можете додати вік дитини та її рівень української.</span><span class="en">Press the button and the message is already prepared in the chat. Feel free to add your child's age and Ukrainian level.</span></p>
       </div>
       <div class="step" tabindex="0" role="button">
         <p class="tag">02</p>
         <h3><span class="ua">Знайомимося</span><span class="en">We get in touch</span></h3>
-        <p><span class="ua">Зв'язуємося з вами у WhatsApp і погоджуємо час безкоштовної зустрічі.</span><span class="en">We message you on WhatsApp and arrange a time for a free meeting.</span></p>
+        <p><span class="ua">Відповідаємо у WhatsApp і погоджуємо час безкоштовної зустрічі.</span><span class="en">We reply on WhatsApp and arrange a time for a free meeting.</span></p>
       </div>
       <div class="step" tabindex="0" role="button">
         <p class="tag">03</p>
@@ -376,7 +353,7 @@ footer .copy{font-size:.82rem;color:var(--muted)}
       </div>
 
       <div class="pill-wrap">
-        <a class="pill" href="#book"><span class="ua">👋 Безкоштовне заняття →</span><span class="en">👋 Free lesson →</span></a>
+        <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20a%20Ukrainian%20teacher%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">👋 Безкоштовне заняття →</span><span class="en">👋 Free lesson →</span></a>
       </div>
     </div>
   </section>
@@ -415,6 +392,54 @@ footer .copy{font-size:.82rem;color:var(--muted)}
   </section>
 
   
+
+  <!-- TEACHERS -->
+  <section class="soft" id="teachers">
+    <div class="col center">
+      <h2><span class="ua">Знайомтесь, <span class="hl">викладачі</span></span><span class="en">Meet our <span class="hl">teachers</span></span></h2>
+      <p class="muted"><span class="ua">Подивіться короткі відео й оберіть того, хто сподобається вашій дитині. Перше знайомство безкоштовне.</span><span class="en">Watch the short videos and choose the teacher your child will like. The first meeting is free.</span></p>
+    </div>
+    <div class="teachers-wrap">
+      <div class="teachers" role="list">
+        <div class="teacher">
+          <button type="button" class="teacher__media" data-video="teachers/anastasiia.mp4" aria-label="Анастасія">
+            <img src="teachers/anastasiia.jpg" alt="" data-alt-ua="Викладачка Ukrainian for You Анастасія" data-alt-en="Ukrainian for You teacher Anastasia" width="405" height="720" loading="lazy">
+            <span class="teacher__play" aria-hidden="true">▶</span>
+          </button>
+          <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D1%96%D1%94%D1%8E." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D1%96%D1%94%D1%8E." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20Ukrainian%20teacher%20Anastasia%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися до Анастасії</span><span class="en">Book with Anastasia</span></a>
+        </div>
+        <div class="teacher">
+          <button type="button" class="teacher__media" data-video="teachers/anna.mp4" aria-label="Анна">
+            <img src="teachers/anna.jpg" alt="" data-alt-ua="Викладачка Ukrainian for You Анна" data-alt-en="Ukrainian for You teacher Anna" width="405" height="720" loading="lazy">
+            <span class="teacher__play" aria-hidden="true">▶</span>
+          </button>
+          <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%90%D0%BD%D0%BD%D0%BE%D1%8E." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%90%D0%BD%D0%BD%D0%BE%D1%8E." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20Ukrainian%20teacher%20Anna%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися до Анни</span><span class="en">Book with Anna</span></a>
+        </div>
+        <div class="teacher">
+          <button type="button" class="teacher__media" data-video="teachers/nastia.mp4" aria-label="Настя">
+            <img src="teachers/nastia.jpg" alt="" data-alt-ua="Викладачка Ukrainian for You Настя" data-alt-en="Ukrainian for You teacher Nastia" width="405" height="720" loading="lazy">
+            <span class="teacher__play" aria-hidden="true">▶</span>
+          </button>
+          <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%9D%D0%B0%D1%81%D1%82%D0%B5%D1%8E." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%9D%D0%B0%D1%81%D1%82%D0%B5%D1%8E." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20Ukrainian%20teacher%20Nastia%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися до Насті</span><span class="en">Book with Nastia</span></a>
+        </div>
+        <div class="teacher">
+          <button type="button" class="teacher__media" data-video="teachers/sofiia.mp4" aria-label="Софія">
+            <img src="teachers/sofiia.jpg" alt="" data-alt-ua="Викладачка Ukrainian for You Софія" data-alt-en="Ukrainian for You teacher Sofia" width="405" height="720" loading="lazy">
+            <span class="teacher__play" aria-hidden="true">▶</span>
+          </button>
+          <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%A1%D0%BE%D1%84%D1%96%D1%94%D1%8E." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%A1%D0%BE%D1%84%D1%96%D1%94%D1%8E." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20Ukrainian%20teacher%20Sofia%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися до Софії</span><span class="en">Book with Sofia</span></a>
+        </div>
+        <div class="teacher">
+          <button type="button" class="teacher__media" data-video="teachers/tetiana.mp4" aria-label="Тетяна">
+            <img src="teachers/tetiana.jpg" alt="" data-alt-ua="Викладачка Ukrainian for You Тетяна" data-alt-en="Ukrainian for You teacher Tetiana" width="405" height="720" loading="lazy">
+            <span class="teacher__play" aria-hidden="true">▶</span>
+          </button>
+          <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%A2%D0%B5%D1%82%D1%8F%D0%BD%D0%BE%D1%8E." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%A2%D0%B5%D1%82%D1%8F%D0%BD%D0%BE%D1%8E." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20Ukrainian%20teacher%20Tetiana%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися до Тетяни</span><span class="en">Book with Tetiana</span></a>
+        </div>
+      </div>
+    </div>
+    <p class="small muted center teachers-hint"><span class="ua">Гортайте вбік, щоб побачити всіх викладачів →</span><span class="en">Swipe to see all teachers →</span></p>
+  </section>
 
   <!-- FOUNDER -->
   <section class="blue" id="founder">
@@ -478,7 +503,7 @@ footer .copy{font-size:.82rem;color:var(--muted)}
       </p>
 
       <div class="pill-row">
-        <a class="pill" href="#book"><span class="ua">Записатися на безкоштовне ознайомче заняття →</span><span class="en">Sign up for a free intro lesson →</span></a>
+        <a class="pill wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20a%20Ukrainian%20teacher%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">Записатися на безкоштовне ознайомче заняття →</span><span class="en">Sign up for a free intro lesson →</span></a>
       </div>
       <p class="small muted" style="margin-top:14px;">
         <span class="ua">Разом визначимо, яка тривалість і формат підійдуть вашій дитині. Після безкоштовної ознайомчої зустрічі ви отримаєте конкретну пропозицію та посилання на оплату.</span>
@@ -520,7 +545,7 @@ footer .copy{font-size:.82rem;color:var(--muted)}
       </details>
       <details class="faq-item">
         <summary><span class="ua">Чи можна спробувати перед оплатою?</span><span class="en">Can we try it before paying?</span></summary>
-        <p><span class="ua">Так. Після заявки ми зв'язуємося з вами у WhatsApp і домовляємося про час безкоштовної ознайомчої зустрічі. На ній вчитель знайомиться з дитиною, визначає її рівень і потреби, а ви можете поставити всі питання — і вже після цього отримуєте конкретну пропозицію щодо формату та оплати.</span><span class="en">Yes. After you sign up, we message you on WhatsApp and arrange a time for a free introductory meeting. During it, the teacher gets to know your child, assesses their level and needs, and you can ask any questions — afterwards you'll receive a concrete offer on format and payment.</span></p>
+        <p><span class="ua">Так. Ви пишете нам у WhatsApp, ми відповідаємо і домовляємося про час безкоштовної ознайомчої зустрічі. На ній вчитель знайомиться з дитиною, визначає її рівень і потреби, а ви можете поставити всі питання — і вже після цього отримуєте конкретну пропозицію щодо формату та оплати.</span><span class="en">Yes. You message us on WhatsApp, we reply and arrange a time for a free introductory meeting. During it, the teacher gets to know your child, assesses their level and needs, and you can ask any questions — afterwards you'll receive a concrete offer on format and payment.</span></p>
       </details>
       <details class="faq-item">
         <summary><span class="ua">Чи потрібно батькам бути поруч під час заняття?</span><span class="en">Do parents need to be present during the lesson?</span></summary>
@@ -537,83 +562,13 @@ footer .copy{font-size:.82rem;color:var(--muted)}
     </div>
   </section>
 
-  <!-- BOOKING FORM -->
+  <!-- BOOKING / WHATSAPP CTA -->
   <section id="book" class="blue">
-    <div class="col">
+    <div class="col center">
       <h2><span class="ua">Почнімо з простого — познайомимося!</span><span class="en">Let's start simple — let's get acquainted!</span></h2>
-      <p class="muted"><span class="ua">Розкажіть нам трохи про дитину. Ми зв'яжемося з вами, відповімо на запитання та домовимося про безкоштовну ознайомчу зустріч.</span><span class="en">Tell us a little about your child. We'll get in touch, answer your questions and arrange a free introductory meeting.</span></p>
-
-      <div class="book-card" style="background:#fff;color:var(--ink);">
-        <form class="book-form" id="bookForm">
-          <div class="book-field">
-            <label><span class="ua">Ім'я батьків</span><span class="en">Parent's name</span> *</label>
-            <input type="text" id="bParent" required>
-          </div>
-          <div class="book-field">
-            <label><span class="ua">Номер WhatsApp</span><span class="en">WhatsApp number</span> *</label>
-            <div style="display:flex;gap:8px;">
-              <select id="bPhoneCode" style="flex:0 0 auto;width:auto;max-width:120px;">
-                <option value="+1">🇺🇸 +1</option>
-                <option value="+1">🇨🇦 +1</option>
-                <option value="+44">🇬🇧 +44</option>
-                <option value="+49" selected>🇩🇪 +49</option>
-                <option value="+33">🇫🇷 +33</option>
-                <option value="+34">🇪🇸 +34</option>
-                <option value="+39">🇮🇹 +39</option>
-                <option value="+31">🇳🇱 +31</option>
-                <option value="+32">🇧🇪 +32</option>
-                <option value="+41">🇨🇭 +41</option>
-                <option value="+43">🇦🇹 +43</option>
-                <option value="+48">🇵🇱 +48</option>
-                <option value="+420">🇨🇿 +420</option>
-                <option value="+46">🇸🇪 +46</option>
-                <option value="+47">🇳🇴 +47</option>
-                <option value="+45">🇩🇰 +45</option>
-                <option value="+353">🇮🇪 +353</option>
-                <option value="+351">🇵🇹 +351</option>
-                <option value="+380">🇺🇦 +380</option>
-                <option value="">🌐 other</option>
-              </select>
-              <input type="tel" id="bPhone" placeholder="170 1234567" style="flex:1;" required>
-            </div>
-          </div>
-          <div class="book-field">
-            <label><span class="ua">Вік дитини</span><span class="en">Child's age</span> *</label>
-            <input type="text" id="bAge" required>
-          </div>
-          <div class="book-field">
-            <label><span class="ua">Країна проживання</span><span class="en">Country of residence</span> *</label>
-            <input type="text" id="bCountry" required>
-          </div>
-          <div class="book-field">
-            <label><span class="ua">Поточний рівень української</span><span class="en">Current Ukrainian level</span> *</label>
-            <select id="bLevel" required>
-              <option value="" data-ua="" data-en=""></option>
-              <option value="fluent" data-ua="Вільно говорить, читає та пише" data-en="Speaks, reads and writes fluently"></option>
-              <option value="speaks_no_literacy" data-ua="Говорить, але не читає і не пише" data-en="Speaks, but doesn't read or write"></option>
-              <option value="understands_other_lang" data-ua="Розуміє українську, але відповідає іншою мовою" data-en="Understands Ukrainian, but answers in another language"></option>
-              <option value="few_words" data-ua="Розуміє окремі слова" data-en="Understands a few words"></option>
-              <option value="almost_none" data-ua="Майже не знає української" data-en="Knows almost no Ukrainian"></option>
-            </select>
-          </div>
-          <div class="book-field">
-            <label><span class="ua">Додаткова інформація (необов'язково)</span><span class="en">Additional information (optional)</span></label>
-            <textarea id="bNotes" rows="3"></textarea>
-          </div>
-          <div class="book-consent">
-            <input type="checkbox" id="bConsent" required>
-            <label for="bConsent"><span class="ua">Погоджуюсь на обробку даних для зв'язку щодо заняття. <a href="#privacy" style="text-decoration:underline;color:inherit;">Політика конфіденційності</a>.</span><span class="en">I agree to the processing of my data to be contacted about the lesson. <a href="#privacy" style="text-decoration:underline;color:inherit;">Privacy policy</a>.</span></label>
-          </div>
-          <button type="submit" class="pill" style="width:100%;">
-            <span class="ua">Записатися на безкоштовне заняття →</span><span class="en">Sign up for a free lesson →</span>
-          </button>
-        </form>
-
-        <div class="book-success" id="bookSuccess">
-          <h3><span class="ua">Дякуємо! Заявку отримано 🎉</span><span class="en">Thank you! Your request has been received 🎉</span></h3>
-          <p class="muted"><span class="ua">Наступний крок — написати нам у WhatsApp, щоб узгодити зручний час для заняття вашої дитини.</span><span class="en">The next step is to contact us on WhatsApp so we can arrange a convenient time for your child's lesson.</span></p>
-          <a class="pill pill--lime" id="bookWhatsAppBtn" href="#" target="_blank" rel="noopener"><span class="ua">Продовжити у WhatsApp →</span><span class="en">Continue to WhatsApp →</span></a>
-        </div>
+      <p class="muted"><span class="ua">Напишіть нам у WhatsApp — повідомлення вже готове, лишиться лише натиснути «Надіслати». Ми відповімо на запитання та домовимося про безкоштовну ознайомчу зустріч.</span><span class="en">Message us on WhatsApp — the text is already prepared, you just press "Send". We'll answer your questions and arrange a free introductory meeting.</span></p>
+      <div class="pill-row">
+        <a class="pill pill--lime wa-cta" href="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-ua="https://wa.me/380683521151?text=%D0%92%D1%96%D1%82%D0%B0%D1%8E%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%20%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D1%87%D0%B5%D0%BC%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%D0%BC%D0%BE%D0%B2%D0%B8." data-href-en="https://wa.me/380683521151?text=Hello%21%20I%27d%20like%20to%20book%20a%20trial%20meeting%20with%20a%20Ukrainian%20teacher%20for%20my%20child." target="_blank" rel="noopener"><span class="ua">💬 Записатися на безкоштовне заняття →</span><span class="en">💬 Sign up for a free lesson →</span></a>
       </div>
     </div>
   </section>
@@ -637,8 +592,8 @@ footer .copy{font-size:.82rem;color:var(--muted)}
       <details class="legal-block" id="privacy">
         <summary><h3><span class="ua">Політика конфіденційності</span><span class="en">Privacy Policy</span></h3></summary>
         <div class="legal-body">
-        <p><span class="ua block">Під час заповнення форми на цьому сайті ми збираємо: ім'я батьків, номер WhatsApp, вік дитини, країну проживання, поточний рівень української мови та додаткові коментарі (якщо ви їх залишаєте).</span><span class="en block">When you fill in the form on this site, we collect: the parent's name, WhatsApp number, child's age, country of residence, current Ukrainian level, and any additional notes you leave.</span></p>
-        <p><span class="ua block">Ці дані використовуються лише для того, щоб зв'язатися з вами щодо заняття, підібрати формат і вчителя для дитини та відповісти на ваші запитання. Дані зберігаються у наших Google-формах і передаються нам через WhatsApp. Вони не продаються та не передаються третім особам для маркетингових цілей.</span><span class="en block">This data is used only to contact you about the lesson, choose a suitable format and teacher for your child, and answer your questions. Data is stored in our Google Forms and sent to us via WhatsApp. It is not sold or shared with third parties for marketing purposes.</span></p>
+        <p><span class="ua block">На цьому сайті немає форм для збору даних. Щоб записатися, ви самі пишете нам у WhatsApp — тому ми отримуємо лише ту інформацію, яку ви вирішили нам надіслати (наприклад, ім'я, вік дитини, країну проживання, рівень української).</span><span class="en block">This site has no data-collection forms. To sign up, you message us on WhatsApp yourself — so we only receive the information you choose to send us (for example, your name, your child's age, country of residence and Ukrainian level).</span></p>
+        <p><span class="ua block">Ці дані використовуються лише для того, щоб зв'язатися з вами щодо заняття, підібрати формат і вчителя для дитини та відповісти на ваші запитання. Вони не продаються та не передаються третім особам для маркетингових цілей. Спілкування у WhatsApp також регулюється політикою самого WhatsApp.</span><span class="en block">This information is used only to contact you about the lesson, choose a suitable format and teacher for your child, and answer your questions. It is not sold or shared with third parties for marketing purposes. Communication on WhatsApp is also governed by WhatsApp's own privacy policy.</span></p>
         <p><span class="ua block">Щоб уточнити, видалити або оновити свої дані, напишіть нам на irenlutsen@gmail.com або у WhatsApp.</span><span class="en block">To review, delete or update your data, contact us at irenlutsen@gmail.com or via WhatsApp.</span></p>
         </div>
       </details>
@@ -693,58 +648,12 @@ footer .copy{font-size:.82rem;color:var(--muted)}
   </div>
 </footer>
 
-<!-- Lead magnet popup -->
-<div class="lm-overlay" id="lmOverlay">
-  <div class="lm-modal">
-    <button class="lm-close" id="lmClose" aria-label="Close">&times;</button>
-
-    <div class="lm-step-form" id="lmStepForm">
-      <svg class="lm-icon" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M22 9 C15 3 5 5 4 12 C3 20 12 26 22 33 C32 26 41 20 40 12 C39 5 29 3 22 9 Z" fill="none" stroke="#2B7BF6" stroke-width="2.4" stroke-linejoin="round"/>
-        <path d="M22 9 L22 33" stroke="#2B7BF6" stroke-width="2"/>
-        <g stroke="#CFF671" stroke-width="2.4" stroke-linecap="round">
-          <path d="M17 3 l6 6 M23 3 l-6 6 M20 0 l0 12 M14 6 l12 0"/>
-        </g>
-      </svg>
-      <h3><span class="ua">Не знаєте, з чого почати вдома?</span><span class="en">Not sure where to start at home?</span></h3>
-      <p class="lm-sub">
-        <span class="ua">Простий план на тиждень: 10–15 хвилин гри щодня — і дитина говорить більше, без тиску і домашніх завдань. Залиште email — і отримайте PDF одразу.</span>
-        <span class="en">A simple one-week plan: 10–15 minutes of play a day — and your child speaks more, no pressure, no homework. Leave your email — and get the PDF right away.</span>
-      </p>
-      <div class="lm-preview"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
-
-      <form class="lm-form" id="lmForm" action="https://docs.google.com/forms/d/e/1FAIpQLSeH_mbERQXutKrTdrtCD9ZNcZBQ0xLBJJMe1YTzdoxKbURWpg/formResponse" method="POST" target="lmHiddenFrame">
-        <input type="text" id="lmName" name="entry.1025746191" placeholder="Ім'я (необов'язково) / Name (optional)">
-        <input type="email" id="lmEmail" name="entry.1734166934" placeholder="Ваш email / Your email" required>
-        <button type="submit" class="lm-submit"><span class="ua">Отримати безкоштовно</span><span class="en">Get it for free</span></button>
-        <p class="lm-fine"><span class="ua">Без спаму. Лише корисні матеріали та інколи — новини про заняття.</span><span class="en">No spam. Just useful materials and occasional updates about lessons.</span></p>
-      </form>
-    </div>
-
-    <div class="lm-success" id="lmSuccess">
-      <svg class="lm-icon" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M22 9 C15 3 5 5 4 12 C3 20 12 26 22 33 C32 26 41 20 40 12 C39 5 29 3 22 9 Z" fill="none" stroke="#2B7BF6" stroke-width="2.4" stroke-linejoin="round"/>
-        <path d="M22 9 L22 33" stroke="#2B7BF6" stroke-width="2"/>
-        <g stroke="#CFF671" stroke-width="2.4" stroke-linecap="round">
-          <path d="M17 3 l6 6 M23 3 l-6 6 M20 0 l0 12 M14 6 l12 0"/>
-        </g>
-      </svg>
-      <h3><span class="ua">Дякуємо! Ваш план на тиждень тут 💛</span><span class="en">Thank you! Your 7-day plan is here 💛</span></h3>
-      <p class="lm-sub"><span class="ua">Натисніть кнопку нижче, щоб завантажити PDF.</span><span class="en">Click the button below to download the PDF.</span></p>
-      <a class="lm-download" href="https://drive.google.com/uc?export=download&id=1kCRkb-gDyVbmdfD5HZv7aBeT3mv62ayY" target="_blank" rel="noopener"><span class="ua">Завантажити PDF</span><span class="en">Download PDF</span></a>
-    </div>
-  </div>
+<div class="vmodal" id="vmodal" hidden>
+  <button type="button" class="vmodal__close" id="vmodalClose" aria-label="Close">&times;</button>
+  <video id="vmodalVideo" controls playsinline preload="none"></video>
 </div>
-<iframe name="lmHiddenFrame" id="lmHiddenFrame" style="display:none;"></iframe>
 
 <script>
-  function refreshLevelOptions(lang){
-    var sel = document.getElementById('bLevel');
-    if (!sel) return;
-    Array.prototype.forEach.call(sel.options, function(opt){
-      opt.textContent = lang === 'en' ? opt.dataset.en : opt.dataset.ua;
-    });
-  }
   function refreshImageAlts(lang){
     document.querySelectorAll('img[data-alt-ua]').forEach(function(img){
       img.setAttribute('alt', lang === 'en' ? img.dataset.altEn : img.dataset.altUa);
@@ -754,8 +663,10 @@ footer .copy{font-size:.82rem;color:var(--muted)}
     document.body.classList.toggle('lang-en', lang === 'en');
     document.documentElement.lang = lang === 'en' ? 'en' : 'uk';
     document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
-    refreshLevelOptions(lang);
     refreshImageAlts(lang);
+    document.querySelectorAll('.wa-cta').forEach(function(a){
+      a.setAttribute('href', lang === 'en' ? a.dataset.hrefEn : a.dataset.hrefUa);
+    });
   }
   document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
@@ -771,109 +682,21 @@ footer .copy{font-size:.82rem;color:var(--muted)}
       }
     });
   });
-  refreshLevelOptions('ua');
   refreshImageAlts('ua');
 
-  // ---------- Booking form -> WhatsApp ----------
+  // teacher videos
   (function(){
-    var form = document.getElementById('bookForm');
-    var success = document.getElementById('bookSuccess');
-    var waBtn = document.getElementById('bookWhatsAppBtn');
-    var WA_NUMBER = '380683521151';
-    var LEAD_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScd-FloVmN-2XbR1LXHTxlU13ppEsfOZ7R2IypXatrj0dO_kw/formResponse';
-
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      var isEn = document.body.classList.contains('lang-en');
-      var parent = document.getElementById('bParent').value.trim();
-      var phoneCode = document.getElementById('bPhoneCode').value.trim();
-      var phoneLocal = document.getElementById('bPhone').value.trim();
-      var phone = (phoneCode ? phoneCode + ' ' : '') + phoneLocal;
-      var age = document.getElementById('bAge').value.trim();
-      var country = document.getElementById('bCountry').value.trim();
-      var levelSel = document.getElementById('bLevel');
-      var levelOpt = levelSel.options[levelSel.selectedIndex];
-      var level = isEn ? levelOpt.dataset.en : levelOpt.dataset.ua;
-      var notes = document.getElementById('bNotes').value.trim();
-
-      var lines;
-      if (isEn) {
-        lines = [
-          "Hello! I'd like to sign up my child for Ukrainian lessons.",
-          "Parent: " + parent,
-          "WhatsApp: " + phone,
-          "Child's age: " + age,
-          "Country: " + country,
-          "Ukrainian level: " + level
-        ];
-        if (notes) lines.push("Additional info: " + notes);
-      } else {
-        lines = [
-          "Вітаю! Хочу записати дитину на заняття з української мови.",
-          "Ім'я батьків: " + parent,
-          "WhatsApp: " + phone,
-          "Вік дитини: " + age,
-          "Країна: " + country,
-          "Рівень української: " + level
-        ];
-        if (notes) lines.push("Додатково: " + notes);
-      }
-      // save the lead to Google Form first, so it is recorded even if WhatsApp is never sent
-      try {
-        var body = new URLSearchParams();
-        body.append('entry.225297217', parent);
-        body.append('entry.1538397252', phone);
-        body.append('entry.1017969168', age);
-        body.append('entry.851738105', country);
-        body.append('entry.392618274', levelOpt.dataset.ua || level);
-        body.append('entry.1289362310', notes);
-        fetch(LEAD_FORM_URL, { method: 'POST', mode: 'no-cors', body: body, keepalive: true });
-      } catch (err) {}
-
-      var text = encodeURIComponent(lines.join('\n'));
-      var waUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + text;
-      waBtn.setAttribute('href', waUrl);
-
-      form.classList.add('hide');
-      success.classList.add('show');
-      window.open(waUrl, '_blank');
-
-      if (typeof gtag === 'function') { gtag('event', 'booking_form_submit'); }
+    var modal=document.getElementById('vmodal'), vid=document.getElementById('vmodalVideo');
+    function close(){ vid.pause(); vid.removeAttribute('src'); vid.load(); modal.hidden=true; }
+    document.querySelectorAll('.teacher__media').forEach(function(b){
+      b.addEventListener('click',function(){
+        vid.src=b.dataset.video; modal.hidden=false;
+        var p=vid.play(); if(p&&p.catch) p.catch(function(){});
+      });
     });
-  })();
-
-  // ---------- Lead magnet popup ----------
-  (function(){
-    var overlay = document.getElementById('lmOverlay');
-    var closeBtn = document.getElementById('lmClose');
-    var form = document.getElementById('lmForm');
-    var stepForm = document.getElementById('lmStepForm');
-    var success = document.getElementById('lmSuccess');
-    var SEEN_KEY = 'ufy_lm_seen';
-
-    var FORCE = /[?&]popup=1/.test(location.search);
-    function openPopup(){
-      try { if (!FORCE && localStorage.getItem(SEEN_KEY)) return; } catch(e){}
-      overlay.classList.add('open');
-    }
-    function closePopup(remember){
-      overlay.classList.remove('open');
-      if (remember) { try { localStorage.setItem(SEEN_KEY, '1'); } catch(e){} }
-    }
-    try {
-      if (FORCE || !localStorage.getItem(SEEN_KEY)) { setTimeout(openPopup, FORCE ? 1500 : 12000); }
-    } catch(e){}
-
-    closeBtn.addEventListener('click', function(){ closePopup(true); });
-    overlay.addEventListener('click', function(e){ if (e.target === overlay) closePopup(true); });
-
-    form.addEventListener('submit', function(){
-      setTimeout(function(){
-        stepForm.classList.add('hide');
-        success.classList.add('show');
-        try { localStorage.setItem(SEEN_KEY, '1'); } catch(e){}
-      }, 600);
-    });
+    document.getElementById('vmodalClose').addEventListener('click',close);
+    modal.addEventListener('click',function(e){ if(e.target===modal) close(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!modal.hidden) close(); });
   })();
 </script>
 
